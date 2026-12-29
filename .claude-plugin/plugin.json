@@ -1,0 +1,21 @@
+{
+  "name": "deviantly-creator-studio",
+  "displayName": "Deviantly \u2013 Creator Studio",
+  "version": "0.1.0",
+  "description": "Plan video ideas, audit topic saturation, find breakout opening hooks, break down video performance, optimize posting times, and compare creators.",
+  "author": {
+    "name": "Deviantly",
+    "url": "https://deviantly.ai/claude"
+  },
+  "homepage": "https://deviantly.ai/claude",
+  "license": "MIT",
+  "keywords": [
+    "creator-studio",
+    "video-ideas",
+    "hooks",
+    "posting-time",
+    "tiktok",
+    "youtube-shorts",
+    "instagram-reels"
+  ]
+}
