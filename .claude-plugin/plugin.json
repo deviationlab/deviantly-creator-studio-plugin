@@ -1,6 +1,6 @@
 {
   "name": "deviantly-creator-studio",
-  "displayName": "Deviantly \u2013 Creator Studio",
+  "displayName": "Deviantly – Creator Studio",
   "version": "1.0.0",
   "description": "Plan high-upside short-form video ideas for TikTok, YouTube Shorts, and Instagram Reels. Audit topic saturation before filming, find winning opening hooks, break down why specific videos outperformed their channel baseline, optimize local posting hours by median views, and compare creators side by side.",
   "author": {
@@ -8,7 +8,6 @@
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "privacyPolicyUrl": "https://deviantly.ai/privacy",
   "repository": "https://github.com/deviationlab/deviantly-creator-studio-plugin",
   "license": "MIT",
   "keywords": [
