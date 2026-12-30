@@ -1,8 +1,8 @@
-# Deviantly – Creator Studio for Claude
+# Reelbait - Creator Studio for Claude
 
 **Pick better video topics, hooks, and posting times with live short-form creator data.**
 
-Deviantly Creator Studio helps TikTokers, YouTubers, and Reels creators discover winning video ideas from small and mid-sized channels, check topic saturation, inspect opening hooks, break down individual videos, optimize local posting hours, and benchmark creators.
+Reelbait (by Deviantly) helps TikTokers, YouTubers, and Reels creators discover winning video ideas from small and mid-sized channels, check topic saturation, inspect opening hooks, break down individual videos, optimize local posting hours, and benchmark creators.
 
 [Website](https://deviantly.ai) · [Open the app](https://app.deviantly.ai) · [Plans](https://deviantly.ai/pricing) · [Docs](https://mcp.deviantly.ai/docs) · [Support](https://deviantly.ai/claude/support) · [Privacy](https://deviantly.ai/privacy)
 
@@ -31,13 +31,13 @@ TikTok creators, YouTube Shorts creators, Instagram Reels creators, content stra
 
 ## How to use
 
-1. Enable **Deviantly – Creator Studio** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-creator-studio --marketplace deviationlab/deviantly-creator-studio-plugin`) and sign in with your Deviantly account via OAuth.
+1. Enable **Reelbait - Creator Studio** in Claude's Plugins or Connectors view (or install in Claude Code with `/plugin install deviantly-creator-studio --marketplace deviationlab/reelbait-claude-plugin`) and sign in with your Deviantly account via OAuth.
 2. Free accounts include 5 data lookups per day, resetting at 00:00 UTC; see [Plans](https://deviantly.ai/pricing) for higher limits.
 3. Ask for ideas, saturation checks, hooks, posting hours, video breakdowns, or creator benchmarks in plain language.
 
 ## Good to know
 
-- Country filters use full English country names (such as `United States`, `Vietnam`, or `United Kingdom`) rather than ISO-2 codes.
+- Country filters accept full English country names (such as `United States`, `Vietnam`, or `United Kingdom`) as well as ISO-2 codes (`US`, `VN`, `GB`).
 - Best posting times use median views rather than averages so a single outlier video does not skew the schedule.
 - Hook discovery returns top candidate video links and metadata; it does not auto-edit or publish videos.
 

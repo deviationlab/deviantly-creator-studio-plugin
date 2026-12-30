@@ -1,16 +1,17 @@
 {
   "name": "deviantly-creator-studio",
-  "displayName": "Deviantly – Creator Studio",
-  "version": "1.0.0",
+  "displayName": "Reelbait - Creator Studio",
+  "version": "1.0.1",
   "description": "Plan high-upside short-form video ideas for TikTok, YouTube Shorts, and Instagram Reels. Audit topic saturation before filming, find winning opening hooks, break down why specific videos outperformed their channel baseline, optimize local posting hours by median views, and compare creators side by side.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
-  "repository": "https://github.com/deviationlab/deviantly-creator-studio-plugin",
+  "repository": "https://github.com/deviationlab/reelbait-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "reelbait",
     "creator-studio",
     "content-creator",
     "video-ideas",
