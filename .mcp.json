@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "deviantly": {
+    "deviantly-creator-studio": {
       "type": "http",
       "url": "https://mcp.deviantly.ai/mcp/creator-studio"
     }

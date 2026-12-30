@@ -5,7 +5,7 @@ description: Generate actionable short-form video ideas grounded in breakout for
 
 # Post Ideas
 
-1. Call `get_post_ideas` (or query breakout `serving.video_radar` videos with small/mid creators).
+1. Call `get_post_ideas` (focusing on high-performing short-form videos from small and mid-sized creators).
 2. Exclude `news_drama` clip-farming and algorithm-bait tags (`#creatorsearchinsights`, `#musteatinmycity`).
 3. Output 5–10 concrete, filmable ideas: Hook concept, Format, Why it works, Reference breakout URL.
 

@@ -1,21 +1,28 @@
 {
   "name": "deviantly-creator-studio",
   "displayName": "Deviantly \u2013 Creator Studio",
-  "version": "0.1.0",
-  "description": "Plan video ideas, audit topic saturation, find breakout opening hooks, break down video performance, optimize posting times, and compare creators.",
+  "version": "1.0.0",
+  "description": "Plan high-upside short-form video ideas for TikTok, YouTube Shorts, and Instagram Reels. Audit topic saturation before filming, find winning opening hooks, break down why specific videos outperformed their channel baseline, optimize local posting hours by median views, and compare creators side by side.",
   "author": {
     "name": "Deviantly",
     "url": "https://deviantly.ai/claude"
   },
   "homepage": "https://deviantly.ai/claude",
+  "privacyPolicyUrl": "https://deviantly.ai/privacy",
+  "repository": "https://github.com/deviationlab/deviantly-creator-studio-plugin",
   "license": "MIT",
   "keywords": [
     "creator-studio",
+    "content-creator",
     "video-ideas",
-    "hooks",
+    "opening-hooks",
+    "topic-saturation",
     "posting-time",
+    "creator-analytics",
     "tiktok",
     "youtube-shorts",
-    "instagram-reels"
+    "instagram-reels",
+    "video-breakdown",
+    "claude-plugin"
   ]
 }
